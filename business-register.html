@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Business Registration</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.5.0/remixicon.min.css">
+
+  <link rel="stylesheet" href="business-register.css">
+</head>
+<body>
+  <div class="back-arrow">
+    <a href="dashboard.html" title="Go Back">
+      &#8592; 
+    </a>
+  </div>
+  <div class="container">
+    <h1 class="form-title">Register Your Small Business</h1>
+    <form id="business-register-form" class="business-form">
+      <div class="form-group">
+        <label for="business-name">Business Name</label>
+        <input type="text" id="business-name" placeholder="Enter your business name" required>
+      </div>
+      <div class="form-group">
+        <label for="owner-name">Owner Name</label>
+        <input type="text" id="owner-name" placeholder="Enter owner name" required>
+      </div>
+      <div class="form-group">
+        <label for="business-contact">Business Contact</label>
+        <input type="text" id="business-contact" placeholder="Enter your business contact" required>
+      </div>
+      <div class="form-group">
+        <label for="business-email">Business E-Mail</label>
+        <input type="email" id="business-email" placeholder="Enter your business email" required>
+      </div>
+      <div class="form-group">
+        <label for="business-category">Business Category</label>
+        <select id="business-category" required>
+          <option style="color:rgb(0, 0, 0)" value="">Select a category</option>
+          <option style="color:rgb(0, 0, 0)" value="Finance">Finance</option>
+          <option style="color:rgb(0, 0, 0)" value="Marketing">Marketing</option>
+          <option style="color:rgb(0, 0, 0)" value="Investors">Investors</option>
+          <option style="color:rgb(0, 0, 0)" value="Idea Implementation">Idea Implementation</option>
+        </select>
+      </div>
+      <div class="form-group">
+        <label for="business-description">Business Description</label>
+        <textarea id="business-description" placeholder="Describe your business in detail" rows="4" required></textarea>
+      </div>
+      <div class="form-group">
+        <label for="business-goals">Business Goals</label>
+        <textarea id="business-goals" placeholder="What are your business goals?" rows="4" required></textarea>
+      </div>
+      <div class="form-group-checkbox-group">
+        <p>Choose Features You Need:</p>
+        <label><input type="checkbox" value="Tax Savings"> How to spend and save on taxes</label>
+        <label><input type="checkbox" value="Fund Raises"> Fund Raises</label>
+        <label><input type="checkbox" value="Budget Calculations"> Budget Calculations</label>
+        <label><input type="checkbox" value="Finance Advisors"> Finance Advisors</label>
+        <label><input type="checkbox" value="Advertisements"> Advertisements</label>
+        <label><input type="checkbox" value="Sponsorships"> Sponsorships</label>
+        <label><input type="checkbox" value="Marketing Strategies"> Product and Marketing Strategies</label>
+        <label><input type="checkbox" value="Collaborations"> Collaboration with big companies</label>
+        <label><input type="checkbox" value="Fund Events"> Fundraisers Events</label>
+      </div>
+      <button type="submit" class="submit-button">Register Business</button>
+    </form>
+  </div>
+  <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.1/firebase-firestore-compat.js"></script>
+  <script src="firebase-config.js"></script>
+  <script src="business-register.js"></script>
+</body>
+</html>
